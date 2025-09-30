@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create:*)",
+      "Bash(C:UsersUserdevelopflutterbinflutter create . --project-name mr_trick)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" create . --project-name mr_trick)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" run)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" run -d chrome)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

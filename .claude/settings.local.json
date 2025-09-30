@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/User/Desktop/Mr. Trick/**)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" pub get)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" run -d chrome)",
+      "Bash(dir:*)",
+      "Bash(ipconfig)",
+      "Bash(npm start)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build web)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" create . --platforms web)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build web --release)",
+      "Bash(python:*)",
+      "Bash(npx http-server:*)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build apk --debug)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" devices)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build windows --release)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" create . --platforms windows)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" doctor --android-licenses)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" doctor -v)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" create . --platforms android)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build apk)",
+      "Bash(\"C:\\Users\\User\\AppData\\Local\\Android\\sdk\\cmdline-tools\\latest\\bin\\sdkmanager\" \"platforms;android-34\")",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" clean)",
+      "Bash(\"C:\\Users\\User\\develop\\flutter\\bin\\flutter\" build apk --release)",
+      "Bash(findstr:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
